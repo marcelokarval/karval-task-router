@@ -1,0 +1,11 @@
+# Concepts
+
+**Task features** are bounded facts a host can disclose, such as a work kind, read-only intent and data class. They exclude the prompt, conversation and credentials. A **classification** assigns a category with optional confidence and provenance. A **decision** records what the policy recommends or why it cannot provide a binding.
+
+A **binding** is a provider/model pair plus exact variant or an explicit `null` when the catalog says the route has no variant. An arbitrary omitted or default variant cannot stand for a requested named variant. A **pin** is an authorized exact choice. **Continuity** requires verified prior admission for the same assignment, project and authenticated scope with a still-eligible binding. A **role constraint** can require another exact binding, for example a distinct review lane. Conflicting mandatory constraints produce a stop, not a tiebreak. An **authorized contingency** is a policy route for a particular trigger and obeys the same hard constraints, including [budget ceilings](contracts.md#budget-eligibility).
+
+A **trust domain** groups an authorized installation, its principals and owned policy store. An individual **project** can narrow routing inside that domain. A **profile** describes eligible routes and preference order. A **revision** freezes policy content and provenance; current host capabilities and authorization still matter when using a decision.
+
+A **dispatch occurrence** is owned by the host. A requested binding, host admission, runtime observation and outcome are distinct. **Acceptance** requires an authorized independent reviewer, even if the native worker completed earlier. **Coverage** uses matches supported by authorized [stage evidence](contracts.md#stage-authority) over independently known eligible occurrences; a complete window with no dispatches differs from missing instrumentation.
+
+**Guidance** recommends and explains. **Observability** captures and compares evidence. **Enforcement** makes selected host paths obey a verified guard before dispatch. The service makes recommendations and stores evidence without acquiring native dispatch authority. See the [decision contract](contracts.md#decisions) and [operator scenarios](operations.md).
